@@ -107,7 +107,7 @@ public class Wrappers {
         ObjectMapper mapper = new ObjectMapper();
         try {
             String userDir = System.getProperty("user.dir");
-            File jsonFile = new File(userDir, year + "-oscar-winner-data.json");
+            File jsonFile = new File(userDir, "/src/test/resources/"+year + "-oscar-winner-data.json");
             mapper.writerWithDefaultPrettyPrinter().writeValue(jsonFile, filmDetails);
             System.out.println("Data successfully written to: " + jsonFile.getAbsolutePath());
             Assert.assertTrue(jsonFile.exists(), 
